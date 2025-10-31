@@ -1,0 +1,15 @@
+.dashboard-content {
+  &__summary {
+    display: flex;
+    align-items: stretch;
+    gap: 15px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .dashboard-content {
+    &__summary {
+      flex-direction: column;
+    }
+  }
+}

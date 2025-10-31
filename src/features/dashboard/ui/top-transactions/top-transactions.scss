@@ -1,0 +1,58 @@
+.top-transactions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-height: 355px;
+  min-width: 330px;
+  padding: 20px;
+
+  border-radius: 16px;
+  border: 1px solid var(--New-Gray);
+  background: var(--New-White);
+
+  box-shadow:
+    0px 4px 4px -4px rgba(12, 12, 13, 0.05),
+    0px 16px 32px -4px rgba(12, 12, 13, 0.1);
+
+  &__header {
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+  }
+
+  &__title {
+    color: var(--New-Primary-900);
+    font-family: Urbanist;
+    font-size: 1.5rem;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 110%;
+    letter-spacing: -0.96px;
+  }
+
+  &__sub-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 10px 8px;
+
+    border-radius: 200px;
+    border: 0.5px solid var(--New-Grayscale-100);
+    background: var(--New-Gray);
+
+    color: var(--New-Grayscale-900);
+    font-family: Urbanist;
+    font-size: 0.75rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 130%;
+  }
+
+  &__transactions {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    overflow-y: scroll;
+  }
+}

@@ -1,0 +1,12 @@
+.summary {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+@media (max-width: 900px) {
+  .summary {
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  }
+}
